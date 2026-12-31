@@ -3,9 +3,9 @@ import org.jetbrains.intellij.platform.gradle.IntelliJPlatformType
 
 plugins {
     id("java")
-    id("org.jetbrains.kotlin.jvm") version "2.4.20"
-    id("org.jetbrains.intellij.platform") version "2.19.0"
-    id("org.jlleitschuh.gradle.ktlint") version "14.2.0"
+    id("org.jetbrains.kotlin.jvm") version "2.5.0"
+    id("org.jetbrains.intellij.platform") version "2.20.1"
+    id("org.jlleitschuh.gradle.ktlint") version "15.0.1"
     id("org.jetbrains.changelog") version "2.5.0"
 }
 
